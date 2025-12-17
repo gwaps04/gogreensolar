@@ -1,0 +1,23 @@
+/* 1. Reset standard browser spacing */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  /* Use the font we imported in the component */
+  font-family: 'Poppins', sans-serif; 
+  background-color: #ffffff;
+}
+
+/* 2. Fix the Vite Root Container */
+/* This was causing the "box" look in your screenshot */
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: left; /* Resets the default center alignment */
+}
